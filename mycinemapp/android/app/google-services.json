@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "264120666426",
+    "project_id": "cinemapp-mad-final",
+    "storage_bucket": "cinemapp-mad-final.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:264120666426:android:293bd52fc7dd559f99a803",
+        "android_client_info": {
+          "package_name": "com.example.mycinemapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjUOX7ECPVRUgFAY30luRhnuHAbWKxliw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
