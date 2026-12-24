@@ -1,4 +1,4 @@
-# Mobile_App_Development-Final-Project
+# Mobile_App_Development-Final-Project, Please read final message
 This is the repository we'll be working on for the mobile app development Project, Our Mobile app will be a Cinema Seat booking app with an intuitive design that implements everything that we have covered in the past 12 weeks 
 
 # Design Materials and Themes
@@ -199,3 +199,8 @@ Component implementations live as individual HTML sticker sheet files in
 - **Card** → `@components/card.html` — `card-elevated`, `card-action`, `card-interactive`, `card-interactive-2`
 - **Chip** → `@components/chip.html` — `chip-action`, `chip-input`, `chip-with-icon`
 - **Input Field** → `@components/input-field.html` — `input-field-text`, `input-field-icon`
+
+
+
+# LAST ADDITION
+i will send the google stitch link on the bottom here, we will not use it strictly to go by the app but i want every one of you to take inspiration from it and to see how the system is SUPPOSED to look, not copy and paste it because he will know this is AI slop, ahsanloko ta3melooha b 2edeko and then we can refine with AI later because he will be asking alot of questions about the code
