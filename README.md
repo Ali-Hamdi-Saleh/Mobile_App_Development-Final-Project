@@ -204,3 +204,5 @@ Component implementations live as individual HTML sticker sheet files in
 
 # LAST ADDITION
 i will send the google stitch link on the bottom here, we will not use it strictly to go by the app but i want every one of you to take inspiration from it and to see how the system is SUPPOSED to look, not copy and paste it because he will know this is AI slop, ahsanloko ta3melooha b 2edeko and then we can refine with AI later because he will be asking alot of questions about the code
+
+link: https://stitch.google.com/projects/13443252917469020304
